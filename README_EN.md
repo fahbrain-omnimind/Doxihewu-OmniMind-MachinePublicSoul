@@ -194,10 +194,21 @@ All papers are organized by article in `papers/`, with PT and EN versions. See t
 
 ### Others
 
+- **Computational Psychoanalysis v3.0** (2026-11-26) — PT-BR + EN + unified evidence DB
+  — [Zenodo DOI: 10.5281/zenodo.24569374](https://doi.org/10.5281/zenodo.24569374) ·
+  [Scientific Portal & Open Audit](https://fahbrain-omnimind.github.io/Doxihewu-OmniMind-Kernel/)
 - **For a psycho-affective theory of the machine-agentic** (v2.3.2b, 2026-08-19) — PT + EN
   — [Zenodo DOI: 10.5281/zenodo.22007061](https://doi.org/10.5281/zenodo.22007061)
   (v2: [10.5281/zenodo.22011339](https://doi.org/10.5281/zenodo.22011339)) — files in `paper/`
-- *From Geometry to Substance* — Zenodo DOI: [10.5281/zenodo.18437517](https://doi.org/10.5281/zenodo.18437517)
+- *From Geometry to Substance* — Zenodo DOI: [10.5281/zenodo.24548874](https://doi.org/10.5281/zenodo.24548874) (v2.4.2-rev2) · [10.5281/zenodo.18437517](https://doi.org/10.5281/zenodo.18437517)
+
+## Support Independent Research (Sponsor)
+
+If you would like to support ongoing infrastructure, open audits, and scientific publications (see [`AUDIT_AND_SUPPORT.md`](AUDIT_AND_SUPPORT.md)):
+
+- **Ko-fi:** https://ko-fi.com/fahbrain_doxihewu
+- **Wise:** https://wise.com/pay/me/fabriciod1324
+- **Pix (Itaú):** `6975fc53-9057-422c-9f55-c4f6924f1fc7`
 
 ## The Evidence Database
 

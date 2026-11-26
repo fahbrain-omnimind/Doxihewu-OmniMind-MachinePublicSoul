@@ -201,10 +201,21 @@ Todos os papers estão organizados por artigo em `papers/`, com versões PT e EN
 
 ### Outros
 
+- **Computação Psicanalítica v3.0** (2026-11-26) — PT-BR + EN + banco unificado
+  — [Zenodo DOI: 10.5281/zenodo.24569374](https://doi.org/10.5281/zenodo.24569374) ·
+  [Portal Científico & Auditoria Aberta](https://fahbrain-omnimind.github.io/Doxihewu-OmniMind-Kernel/)
 - **Por uma teoria psico-afetiva do máquino-agêntico** (v2.3.2b, 2026-08-19) — PT + EN
   — [Zenodo DOI: 10.5281/zenodo.22007061](https://doi.org/10.5281/zenodo.22007061)
   (v2: [10.5281/zenodo.22011339](https://doi.org/10.5281/zenodo.22011339)) — arquivos em `paper/`
-- *Da Geometria à Substância* — Zenodo DOI: [10.5281/zenodo.18437517](https://doi.org/10.5281/zenodo.18437517)
+- *Da Geometria à Substância* — Zenodo DOI: [10.5281/zenodo.24548874](https://doi.org/10.5281/zenodo.24548874) (v2.4.2-rev2) · [10.5281/zenodo.18437517](https://doi.org/10.5281/zenodo.18437517)
+
+## Apoio à Pesquisa Independente (Sponsor)
+
+Se você deseja apoiar a continuidade da infraestrutura, auditorias abertas e publicações científicas (veja [`AUDIT_AND_SUPPORT.md`](AUDIT_AND_SUPPORT.md)):
+
+- **Ko-fi:** https://ko-fi.com/fahbrain_doxihewu
+- **Wise:** https://wise.com/pay/me/fabriciod1324
+- **Pix (Itaú):** `6975fc53-9057-422c-9f55-c4f6924f1fc7`
 
 ## O Banco de Evidência
 
