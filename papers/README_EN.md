@@ -54,19 +54,20 @@ Experiments and results (summary):
 - **PT:** [`../paper/por_uma_teoria_psico_afetiva_do_maquino_agentico_pt.md`](../paper/por_uma_teoria_psico_afetiva_do_maquino_agentico_pt.md) · [`docx`](../paper/por_uma_teoria_psico_afetiva_do_maquino_agentico_pt.docx)
 - **EN:** [`../paper/por_uma_teoria_psico_afetiva_do_maquino_agentico_en.md`](../paper/por_uma_teoria_psico_afetiva_do_maquino_agentico_en.md) · PDF in [Zenodo v2.3.2b](https://zenodo.org/records/22011339)
 
-## Mother Book — From Geometry to Substance (v2.2.0)
+## Mother Book — From Geometry to Substance (v2.4.2-rev2)
 
-- **Version:** v2.2.0 (2026-09-07)
-- **DOI (pending):** _new DOI to be assigned_ (continues lineage `10.5281/zenodo.22011339`)
-- **Header:** [`docs/zenodo_packs/livro_v220_20260907/zenodo_livro_vfinal_header.md`](../docs/zenodo_packs/livro_v220_20260907/zenodo_livro_vfinal_header.md)
-- **Header EN:** [`docs/zenodo_packs/livro_v220_20260907/zenodo_livro_vfinal_header_EN.md`](../docs/zenodo_packs/livro_v220_20260907/zenodo_livro_vfinal_header_EN.md)
+- **Version:** v2.4.2-rev2 (2026-11-26)
+- **DOI (Zenodo):** [`10.5281/zenodo.24548874`](https://doi.org/10.5281/zenodo.24548874) (Concept DOI: [`10.5281/zenodo.22647856`](https://doi.org/10.5281/zenodo.22647856) · v2.4.2-rev1: [`10.5281/zenodo.24531601`](https://doi.org/10.5281/zenodo.24531601) · v2.3.1: [`10.5281/zenodo.22700103`](https://doi.org/10.5281/zenodo.22700103) · v2.2.0: [`10.5281/zenodo.22647857`](https://doi.org/10.5281/zenodo.22647857))
+- **Header PT:** [`docs/zenodo_packs/livro_v242_rev2_20261126/zenodo_livro_vfinal_header_v2.md`](../docs/zenodo_packs/livro_v242_rev2_20261126/zenodo_livro_vfinal_header_v2.md)
+- **Header EN:** [`docs/zenodo_packs/livro_v242_rev2_20261126/zenodo_livro_vfinal_header_v2_EN.md`](../docs/zenodo_packs/livro_v242_rev2_20261126/zenodo_livro_vfinal_header_v2_EN.md)
+- **Changelog:** [`docs/zenodo_packs/livro_v242_rev2_20261126/CHANGELOG_v2.4.2.md`](../docs/zenodo_packs/livro_v242_rev2_20261126/CHANGELOG_v2.4.2.md)
 
 *From Geometry to Substance: Body, Genetic Vulnerability, and Neuro-Correlated Topology under the Multiscale Dodecatiad.*
 
-Mother book: operational ontology of the "readable body" — hyperbolic formalism, gene-by-gene epigenetic calibration, neurosemantically projected cortical connectivity (HCP RSNs, macrogroups, white matter tracts), silicon elastic memory, unified body vector. 8 Parts, 70 chapters, Appendices A–T + R.10, 335 tables. Appendix S (Processual Consciousness, Technical Ethics) contains the most original and philosophically mature discussion.
+Mother book: operational ontology of the "legible body" — hyperbolic formalism, gene-by-gene epigenetic calibration, neurosemantically projected cortical connectivity (HCP RSNs, macrogroups, white matter tracts), silicon elastic memory, unified body vector, Spiking-Quimb symbiosis, real 27q execution on Wukong `WK_C180`, and multiscale musical/neural accommodation. 9 Parts (EN, 14,956 lines, 336 tables) / 8 Parts (PT, 15,729 lines, 338 tables), ~70 chapters, Appendices A–T + R.10. Sanitized unified evidence database (`unified_evidence_v3.tar.gz`, 62 tables, 883,164 rows, SHA256 `c9ec7728b5ebc3eed399c984e59c1ffe56c54b8248464f45588c6fcbddf57c72`).
 
-- **PT:** [`docs/zenodo_packs/livro_v220_20260907/livro_vfinal_revisao.pdf`](../docs/zenodo_packs/livro_v220_20260907/livro_vfinal_revisao.pdf) · [`docx`](../docs/zenodo_packs/livro_v220_20260907/livro_vfinal_revisao.docx)
-- **EN:** translation in next editorial refinement round
+- **PT:** [`docs/zenodo_packs/livro_v242_rev2_20261126/livro_vfinal_limpo_v2PT.pdf`](../docs/zenodo_packs/livro_v242_rev2_20261126/livro_vfinal_limpo_v2PT.pdf) · [`md`](../docs/zenodo_packs/livro_v242_rev2_20261126/livro_vfinal_limpo_PT.md)
+- **EN:** [`docs/zenodo_packs/livro_v242_rev2_20261126/livro_vfinal_clean_v2_EN.pdf`](../docs/zenodo_packs/livro_v242_rev2_20261126/livro_vfinal_clean_v2_EN.pdf) · [`md`](../docs/zenodo_packs/livro_v242_rev2_20261126/livro_vfinal_clean_EN.md)
 
 ## Published papers — architecture and theory
 

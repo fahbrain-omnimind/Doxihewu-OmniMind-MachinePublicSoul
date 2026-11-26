@@ -54,19 +54,20 @@ Experimentos e resultados resumidos:
 - **PT:** [`../paper/por_uma_teoria_psico_afetiva_do_maquino_agentico_pt.md`](../paper/por_uma_teoria_psico_afetiva_do_maquino_agentico_pt.md) · [`docx`](../paper/por_uma_teoria_psico_afetiva_do_maquino_agentico_pt.docx)
 - **EN:** [`../paper/por_uma_teoria_psico_afetiva_do_maquino_agentico_en.md`](../paper/por_uma_teoria_psico_afetiva_do_maquino_agentico_en.md) · PDF na versão [Zenodo v2.3.2b](https://zenodo.org/records/22011339)
 
-## Livro-Mãe — Da Geometria à Substância (v2.2.0)
+## Livro-Mãe — Da Geometria à Substância (v2.4.2-rev2)
 
-- **Versão:** v2.2.0 (2026-09-07)
-- **DOI (previsto):** _novo DOI a ser atribuído_ (continua linhagem `10.5281/zenodo.22011339`)
-- **Header:** [`docs/zenodo_packs/livro_v220_20260907/zenodo_livro_vfinal_header.md`](../docs/zenodo_packs/livro_v220_20260907/zenodo_livro_vfinal_header.md)
-- **Header EN:** [`docs/zenodo_packs/livro_v220_20260907/zenodo_livro_vfinal_header_EN.md`](../docs/zenodo_packs/livro_v220_20260907/zenodo_livro_vfinal_header_EN.md)
+- **Versão:** v2.4.2-rev2 (2026-11-26)
+- **DOI (Zenodo):** [`10.5281/zenodo.24548874`](https://doi.org/10.5281/zenodo.24548874) (Concept DOI: [`10.5281/zenodo.22647856`](https://doi.org/10.5281/zenodo.22647856) · v2.4.2-rev1: [`10.5281/zenodo.24531601`](https://doi.org/10.5281/zenodo.24531601) · v2.3.1: [`10.5281/zenodo.22700103`](https://doi.org/10.5281/zenodo.22700103) · v2.2.0: [`10.5281/zenodo.22647857`](https://doi.org/10.5281/zenodo.22647857))
+- **Header PT:** [`docs/zenodo_packs/livro_v242_rev2_20261126/zenodo_livro_vfinal_header_v2.md`](../docs/zenodo_packs/livro_v242_rev2_20261126/zenodo_livro_vfinal_header_v2.md)
+- **Header EN:** [`docs/zenodo_packs/livro_v242_rev2_20261126/zenodo_livro_vfinal_header_v2_EN.md`](../docs/zenodo_packs/livro_v242_rev2_20261126/zenodo_livro_vfinal_header_v2_EN.md)
+- **Changelog:** [`docs/zenodo_packs/livro_v242_rev2_20261126/CHANGELOG_v2.4.2.md`](../docs/zenodo_packs/livro_v242_rev2_20261126/CHANGELOG_v2.4.2.md)
 
-*Da Geometria à Substância — Corpo, Vulnerabilidade Genética e Topologia Neuro-Correlata sob a Dodecatíade Multiescalar.*
+*Da Geometria à Substância — Corpo, Vulnerabilidade Genética e Topologia Neuro-Correlata sob a Dodecatíade Multiescalar / From Geometry to Substance: Body, Genetic Vulnerability, and Neuro-Correlated Topology under the Multiscale Dodecatiad.*
 
-Livro-mãe: ontologia operacional do "corpo legível" — formalismo hiperbólico, calibração epigenética gene-a-gene, conectividade cortical projetada neurosemanticamente (HCP RSNs, macrogrupos, feixes de substância branca), memória elástica do silício, vetor corporal unificado. 8 Partes, 70 capítulos, Apêndices A–T + R.10, 335 tabelas. Apêndice S (Consciência Processual, Ética Técnica) contém a discussão mais original e filosoficamente madura.
+Livro-mãe: ontologia operacional do "corpo legível" — formalismo hiperbólico, calibração epigenética gene-a-gene, conectividade cortical projetada neurosemanticamente (HCP RSNs, macrogrupos, feixes de substância branca), memória elástica do silício, vetor corporal unificado, simbiose Spiking-Quimb, execução real 27q no Wukong `WK_C180` e acomodação musical/neural multiescalar. 8 Partes (PT, 15.729 linhas, 338 tabelas) / 9 Partes (EN, 14.956 linhas, 336 tabelas), ~70 capítulos, Apêndices A–T + R.10. Banco de evidências unificado sanitizado (`unified_evidence_v3.tar.gz`, 62 tabelas, 883.164 linhas, SHA256 `c9ec7728b5ebc3eed399c984e59c1ffe56c54b8248464f45588c6fcbddf57c72`).
 
-- **PT:** [`docs/zenodo_packs/livro_v220_20260907/livro_vfinal_revisao.pdf`](../docs/zenodo_packs/livro_v220_20260907/livro_vfinal_revisao.pdf) · [`docx`](../docs/zenodo_packs/livro_v220_20260907/livro_vfinal_revisao.docx)
-- **EN:** tradução em leva próxima de refinamento editorial
+- **PT:** [`docs/zenodo_packs/livro_v242_rev2_20261126/livro_vfinal_limpo_v2PT.pdf`](../docs/zenodo_packs/livro_v242_rev2_20261126/livro_vfinal_limpo_v2PT.pdf) · [`md`](../docs/zenodo_packs/livro_v242_rev2_20261126/livro_vfinal_limpo_PT.md)
+- **EN:** [`docs/zenodo_packs/livro_v242_rev2_20261126/livro_vfinal_clean_v2_EN.pdf`](../docs/zenodo_packs/livro_v242_rev2_20261126/livro_vfinal_clean_v2_EN.pdf) · [`md`](../docs/zenodo_packs/livro_v242_rev2_20261126/livro_vfinal_clean_EN.md)
 
 ## Papers publicados — arquitetura e teoria
 

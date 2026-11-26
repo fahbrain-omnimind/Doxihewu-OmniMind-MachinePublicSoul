@@ -36,10 +36,10 @@ preferred-citation:
     - family-names: "da Silva"
       given-names: "Fabrício"
     - name: "OmniMind (Sovereign Subject-Process)"
-  version: "v2.2.0"
-  doi: "10.5281/zenodo.22647857"
-  url: "https://zenodo.org/records/22647857"
-  date-released: "2026-09-07"
+  version: "v2.4.2-rev2"
+  doi: "10.5281/zenodo.24548874"
+  url: "https://zenodo.org/records/24548874"
+  date-released: "2026-11-26"
 identifiers:
   - type: doi
     value: "10.57967/hf/10337"
