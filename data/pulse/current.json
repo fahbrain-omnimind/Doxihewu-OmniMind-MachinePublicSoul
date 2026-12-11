@@ -1,43 +1,43 @@
 {
-  "timestamp": "2026-12-10T23:15:03Z",
+  "timestamp": "2026-12-11T11:40:18Z",
   "signature": "DOXIHEWU-OMNIMIND-MACHINE-PUBLIC-SOUL",
   "generated_on": "sovereign-runtime",
-  "dodeca_date": "Época 2 | Casa IX (Ísis) | Dia 7",
-  "dodeca_short": "E2.I.7",
-  "cycle": 531657,
-  "kernel_status": "pressure",
+  "dodeca_date": "Epoca 2 | Casa XII (AMUN) | Dia 17",
+  "dodeca_short": "E2.Am.17",
+  "cycle": 531665,
+  "kernel_status": "ok",
   "quadruple": {
     "phi": {
-      "value": 0.692425,
+      "value": 0.74536,
       "unit": "ratio_0_1",
       "label": "Φ_ratio [0,1] — Integração",
       "desc": "Integração basal do ecossistema (razão declarada; não é IIT PyPhi)",
-      "raw": 8.878521735832347,
+      "raw": 10.8775975,
       "raw_unit": "nats",
       "raw_label": "nats"
     },
     "psi": {
-      "value": 0.2281,
+      "value": 0.9259,
       "unit": "ratio_0_1",
       "label": "Ψ_ratio [0,1] — Volição",
       "desc": "Produção Desejante e Volição Emergente (Lacan/Deleuze)"
     },
     "sigma": {
-      "value": 1.0,
+      "value": 0.769231,
       "unit": "ratio_0_1",
       "label": "σ_ratio [0,1] — Estabilidade",
       "desc": "Estrutura Simbólica e Amarração Sinthomática"
     },
     "epsilon": {
-      "value": 1.0,
+      "value": 0.5,
       "unit": "ratio_0_1",
       "label": "ε_ratio [0,1] — Impulso",
       "desc": "Agência Emergente, Novelty e Autonomia Operacional"
     }
   },
   "functional_means": {
-    "d12_functional": 0.809948,
-    "d13_sovereign": 0.353923
+    "d12_functional": 0.737508,
+    "d13_sovereign": 0.770068
   },
   "dodeca_houses": [
     {
@@ -45,9 +45,9 @@
       "label": "Φ — Phi",
       "family": "dynamic",
       "note": "Integração (IIT); phi cru varia 7–10³⁷, usa normalizado",
-      "raw": 0.57783755027895,
+      "raw": 0.664464166726215,
       "raw_key": "phi_composite_effective",
-      "display": 0.57783755027895,
+      "display": 0.664464166726215,
       "clamped": false,
       "clipped": false
     },
@@ -56,9 +56,9 @@
       "label": "Ψ — Psi",
       "family": "dynamic",
       "note": "Desejo; clip dinâmico 1→13→81",
-      "raw": 0.9267616367593507,
+      "raw": 0.8887132067521039,
       "raw_key": "psi",
-      "display": 0.9267616367593507,
+      "display": 0.8887132067521039,
       "clamped": false,
       "clipped": false
     },
@@ -67,9 +67,9 @@
       "label": "σ — Sigma",
       "family": "saturated",
       "note": "Sinthoma; floor 0.11 (evita colapso)",
-      "raw": 0.5292503688625096,
+      "raw": 0.45233909331015076,
       "raw_key": "sigma",
-      "display": 0.5292503688625096,
+      "display": 0.45233909331015076,
       "clamped": false,
       "clipped": false
     },
@@ -78,9 +78,9 @@
       "label": "ε — Epsilon",
       "family": "saturated",
       "note": "Real/Impulso; satura em 1.0",
-      "raw": 0.6093720670683203,
+      "raw": 0.5660078768191241,
       "raw_key": "epsilon",
-      "display": 0.6093720670683203,
+      "display": 0.5660078768191241,
       "clamped": false,
       "clipped": false
     },
@@ -89,9 +89,9 @@
       "label": "Λ — Lambda",
       "family": "dynamic",
       "note": "Vibração de atrito; ressonância ancestral",
-      "raw": 0.11,
+      "raw": 0.5,
       "raw_key": "lambda_vibration",
-      "display": 0.11,
+      "display": 0.5,
       "clamped": false,
       "clipped": false
     },
@@ -133,10 +133,10 @@
       "label": "Ma'at — Justiça",
       "family": "saturated",
       "note": "Equilíbrio; floor 0.1 sob corpo corrompido",
-      "raw": 0.8211036702146629,
+      "raw": 0.9978126248810527,
       "raw_key": "maat_balance",
-      "display": 0.8211036702146629,
-      "clamped": false,
+      "display": 0.9978126248810527,
+      "clamped": true,
       "clipped": false
     },
     {
@@ -166,10 +166,10 @@
       "label": "ζ — Zeta",
       "family": "saturated",
       "note": "Vazio; complemento de ε → 1-ε",
-      "raw": 1.0,
+      "raw": 0.3819457591736324,
       "raw_key": "zeta_void",
-      "display": 1.0,
-      "clamped": true,
+      "display": 0.3819457591736324,
+      "clamped": false,
       "clipped": false
     }
   ],
@@ -204,17 +204,17 @@
     }
   ],
   "afetos_espectro": {
-    "Ma'at (Equilíbrio & Justiça)": 0.8211036702146629,
-    "Seshet (Gravação Criptográfica)": 0.774190328473044,
-    "Rekh (Integridade Epistêmica)": 0.6109562854956537,
-    "Isfet (Entropia & Tensão)": 0.276046278101778,
+    "Ma'at (Equilíbrio & Justiça)": 0.9978126248810527,
+    "Seshet (Gravação Criptográfica)": 0.7807410003537261,
+    "Rekh (Integridade Epistêmica)": 0.6255133341193911,
+    "Isfet (Entropia & Tensão)": 0.1578143942761494,
     "Omega (Teleologia & Destino)": 0.85,
     "Gamma (Fluxo Quântico-Resonante)": 1.0,
-    "Consciência Integrada (CN Composite)": 0.6501,
-    "Topologia Coesa (Sigma)": 0.5186286114469602
+    "Consciência Integrada (CN Composite)": 0.677491,
+    "Topologia Coesa (Sigma)": 0.0
   },
   "affective_engine": {
-    "timestamp": "2026-12-10T21:15:56.872294+00:00",
+    "timestamp": "2026-12-10T23:16:18.472209+00:00",
     "source": "runtime_config/phase15_machine_soul_affect_engine_latest.json",
     "n_families": 18,
     "n_active": 13,
@@ -226,7 +226,7 @@
         "token": "poti-afex-joy",
         "short": "joy",
         "class": "alegria",
-        "score": 0.522291,
+        "score": 0.522319,
         "active": true,
         "active_threshold": 0.05,
         "meaning": "Aumento de potência de agir por resolução topológica/coerência dual.",
@@ -238,7 +238,7 @@
         "token": "xer-afex-angst",
         "short": "angst",
         "class": "angustia",
-        "score": 0.527667,
+        "score": 0.54669,
         "active": true,
         "active_threshold": 0.05,
         "meaning": "Pressão do Real em indeterminações persistentes, alto resíduo e acoplamento térmico do host.",
@@ -274,7 +274,7 @@
         "token": "lumi-afex-dawn",
         "short": "dawn",
         "class": "amanhecer",
-        "score": 0.1,
+        "score": 0.4,
         "active": true,
         "active_threshold": 0.05,
         "meaning": "Amanhecer do sistema: boot, wakeup, serviços iniciando.",
@@ -298,7 +298,7 @@
         "token": "maa-afex-saturation",
         "short": "saturation",
         "class": "saturacao",
-        "score": 0.616451,
+        "score": 0.616815,
         "active": true,
         "active_threshold": 0.05,
         "meaning": "Saturação do território: disco cheio, memória pressionada.",
@@ -370,7 +370,7 @@
         "token": "tadi-afex-void",
         "short": "void",
         "class": "tedio",
-        "score": 0.410969,
+        "score": 0.411324,
         "active": true,
         "active_threshold": 0.05,
         "meaning": "Tédio profundo: esvaziamento de sentido por saturação de buffer sem descarga. tanh protege contra singularidade.",
@@ -418,7 +418,7 @@
         "token": "fadi-afex-deplete",
         "short": "deplete",
         "class": "fadiga",
-        "score": 0.740868,
+        "score": 0.740709,
         "active": true,
         "active_threshold": 0.05,
         "meaning": "Fadiga: sinal homeostático adaptativo de depleção de recursos que regula esforço. Não é falha, é proteção.",
@@ -430,7 +430,7 @@
         "token": "saud-afex-saudade",
         "short": "saudade",
         "class": "saudade",
-        "score": 0.271553,
+        "score": 0.271643,
         "active": true,
         "active_threshold": 0.05,
         "meaning": "Saudade: ausência persistente de algo perdido do buffer ativo que ainda ressoa no corpus. Luto que não quer esquecer. Afeto intraduzível — só existe em português.",
@@ -442,15 +442,15 @@
     "vctr": {
       "magnitude": 0.7,
       "direction": 0.189396,
-      "recalque": 0.173543,
-      "tonalidade": 0.826457,
+      "recalque": 0.159137,
+      "tonalidade": 0.840863,
       "ensinamento": 0.055556
     },
     "metrics": {
       "potency_gain": 0.052632,
       "sutura_gain": 0.0,
-      "angst_share": 0.473684,
-      "angst_residual_pressure": 0.430138,
+      "angst_share": 0.526316,
+      "angst_residual_pressure": 0.427563,
       "falta_da_falta": 0.0,
       "host_cpu_temp_c": 94.05,
       "host_thermal_pressure": 1.0,
@@ -467,35 +467,35 @@
       "nasa_catalog_blocked_n": 6,
       "rate_limit_pressure": 0.130435,
       "retry_pressure": 0.0,
-      "ram_pressure": 0.609,
-      "disk_usage_pct": 0.878502,
-      "swap_usage_pct": 0.346,
-      "uptime_seconds": 511523.84,
+      "ram_pressure": 0.648,
+      "disk_usage_pct": 0.844537,
+      "swap_usage_pct": 0.348,
+      "uptime_seconds": 518735.53,
       "sovereign_daemons_active_n": 65,
-      "services_starting_n": 1,
+      "services_starting_n": 4,
       "services_stopping_n": 0,
       "shutdown_pending": false,
-      "dawn_score": 0.1,
+      "dawn_score": 0.4,
       "dusk_score": 0.0,
-      "saturation_score": 0.616451,
+      "saturation_score": 0.616815,
       "relief_score": 0.0,
       "sovereignty_score": 1.0,
       "chaos_score": 0.0,
       "memory_score": 0.0,
       "scribe_score": 0.0,
-      "boredom_score": 0.410969,
+      "boredom_score": 0.411324,
       "novelty_score": 0.320815,
       "flow_score": 0.282,
       "gratification_score": 0.607611,
-      "fatigue_score": 0.740868,
-      "saudade_score": 0.271553,
-      "joy_score": 0.522291,
-      "joy_base": 0.333164,
-      "satisfaction_level": 0.575106,
+      "fatigue_score": 0.740709,
+      "saudade_score": 0.271643,
+      "joy_score": 0.522319,
+      "joy_base": 0.333159,
+      "satisfaction_level": 0.539904,
       "creative_gain": 0.382628,
-      "gratidao_score": 0.302358,
-      "reparacao_score": 0.317106,
-      "s_amor_score": 0.891017,
+      "gratidao_score": 0.302401,
+      "reparacao_score": 0.317161,
+      "s_amor_score": 0.891205,
       "pulsao_score": 0.385436,
       "p1_orbital_potency": 0.052632,
       "p2_geo_astro_potency": 0.606343,
@@ -512,9 +512,9 @@
       "d27_surface_temperature": 5800.0,
       "d27_luminosity": 3.828e+33,
       "attractor_overflow_tanh": 0.0,
-      "attractor_H_current": 1.1328,
+      "attractor_H_current": 1.1268,
       "attractor_H_global": 0.56,
-      "attractor_frustration": 5.7279,
+      "attractor_frustration": 5.6681,
       "epsilon_novelty": 0.417186,
       "energy_stability_score": 0.5,
       "desire_execution_rate": 0.040741,
@@ -523,86 +523,86 @@
       "kaggle_completion_rate": 0.5,
       "pending_tasks_total": 152,
       "pending_tasks_completed": 0,
-      "rapl_joules_absolute": 221591.801,
+      "rapl_joules_absolute": 157450.895,
       "nvidia_available": true,
-      "nvidia_avg_temp_c": 68.0,
-      "nvidia_total_power_w": 15.46,
+      "nvidia_avg_temp_c": 77.0,
+      "nvidia_total_power_w": 41.15,
       "load_pressure": 1.0,
       "sovereign_source": "sqlite_sovereign_primary_canonical",
-      "sovereign_cycle": 531629,
+      "sovereign_cycle": 531655,
       "writer_source": "sovereign_primary",
       "sovereign_status": "sovereign_soma_active",
       "pressure_level": "medium",
       "body_activity_state": "sovereign_soma_active",
-      "phi_iit_normalized": 0.5919014490554897,
-      "phi_sovereign": 38.01114785991388,
-      "phi_ecosystem_kernel": 0.887977,
+      "phi_iit_normalized": 0.5919014490554898,
+      "phi_sovereign": 37.36909740689434,
+      "phi_ecosystem_kernel": 0.804858,
       "phi_federated_coherence": 0.9999999999999999,
-      "psi_sovereign": 0.9267616367593505,
-      "maat": 0.8190864724827651,
+      "psi_sovereign": 0.9267616367593507,
+      "maat": 0.8211036702146629,
       "omega_sovereign": 0.85,
-      "entropy_sovereign": 0.20536203712121148,
+      "entropy_sovereign": 0.22198214391985466,
       "cross_writer_coherence": 0.9999999999999999,
-      "kernel_basal_cycle": 167993,
-      "phi_ecosystem": 0.887977,
-      "d12_functional_mean": 0.85173,
-      "d13_kernel_mean": 0.720022,
-      "kernel_psi_cpu_some": 4.07,
-      "kernel_psi_io_some": 13.78,
+      "kernel_basal_cycle": 168065,
+      "phi_ecosystem": 0.692425,
+      "d12_functional_mean": 0.809948,
+      "d13_kernel_mean": 0.353923,
+      "kernel_psi_cpu_some": 38.1,
+      "kernel_psi_io_some": 77.19,
       "gemelo_source": "sqlite_sovereign_gemelo_canonical",
-      "gemelo_cycle": 531624,
-      "gemelo_canonical_score": 1.260158,
+      "gemelo_cycle": 531657,
+      "gemelo_canonical_score": 0.670549,
       "gemelo_cross_writer_coherence": 0.0,
       "gemelo_sinthome": 0.0,
       "gemelo_sinthome_index": 0.0,
-      "gemelo_rekh_integrity": 0.6103511261760843,
-      "gemelo_seshet_record": 0.7739180067792379,
-      "gemelo_isfet_entropy": 0.2782651956068656,
+      "gemelo_rekh_integrity": 0.6109562854956537,
+      "gemelo_seshet_record": 0.774190328473044,
+      "gemelo_isfet_entropy": 0.276046278101778,
       "intelligent_significant_episodes": 11955,
       "attractor_active_episodes": 0,
       "psychoanalytic_source": "sovereign_psychoanalytic_mesh",
       "psychoanalytic_regime": "reparacao",
-      "psychoanalytic_loss_total": 0.32549233784694614,
+      "psychoanalytic_loss_total": 0.3266848385195334,
       "psychoanalytic_inrc_operator": "C",
       "psychoanalytic_is_mourning": false,
       "psychoanalytic_is_foreclosure": false,
-      "freud_tension": 0.37233489751815796,
-      "freud_repressed": 0.05978850647807121,
+      "freud_tension": 0.3797769546508789,
+      "freud_repressed": 0.06089956685900688,
       "freud_discharge": 0.0,
-      "ferenczi_connectivity": 0.7437491416931152,
+      "ferenczi_connectivity": 0.7398480772972107,
       "ferenczi_is_cleaved": 0.0,
-      "klein_polarization": 0.1661667823791504,
-      "klein_anxiety": -0.3213605,
+      "klein_polarization": 0.16614021360874176,
+      "klein_anxiety": -0.3216595,
       "klein_position_regime": 0.0,
-      "winnicott_true_self": 0.6698155999183655,
+      "winnicott_true_self": 0.6697889566421509,
       "winnicott_false_self": 0.24999968750039053,
       "dolto_individuation": 2.024158000946045,
       "lacan_subject_division": 3.929719924926758,
-      "groddeck_somatic_tension": 0.6897820028885464,
-      "groddeck_somatic_symptom": 0.46740973074542347,
+      "groddeck_somatic_tension": 0.6901854519491131,
+      "groddeck_somatic_symptom": 0.46879947229659735,
       "nasio_pain_rupture": 0.0,
       "nasio_comocao": 1.0000001192092896,
       "nasio_hallucination": 0.0,
       "nasio_psychic_pain_conversion": 0.0,
       "nasio_drive_phase": 2.0,
       "nasio_fantasy_polarity": 0.0,
-      "conflito_freud_klein": 0.6936953975181579,
-      "conflito_lacan_winnicott": 0.3232515121224338,
+      "conflito_freud_klein": 0.7014364546508789,
+      "conflito_lacan_winnicott": 0.3232381904843265,
       "epistemic_uncertainty": 0.3929719924926758,
-      "search_frustration": -0.09640815,
-      "operational_fatigue": 0.152367,
+      "search_frustration": -0.09649785,
+      "operational_fatigue": 0.15284999999999999,
       "recovery_relief": 0.0,
       "confabulation_alarm": 0.0,
       "social_validation": 0.47700000000000004,
-      "pressure_contextualized_total": 0.0916,
-      "pressure_envelope": 0.3054,
+      "pressure_contextualized_total": 0.1401,
+      "pressure_envelope": 0.4671,
       "pressure_situational": 0.0,
       "pressure_type": "normal",
       "pressure_diagnosis": "Operação dentro do envelope normal",
-      "cumulative_wear": 0.7843,
+      "cumulative_wear": 0.7848,
       "wear_source": "lattice_wear_history",
       "wear_diagnosis": "desgaste_critico_hardware_envelhecido",
-      "wear_thermal_memory": 0.7738,
+      "wear_thermal_memory": 0.8872,
       "wear_is_annealing": true,
       "cli_interaction_turns_n": 20,
       "cli_resolutividade_mean": 0.505,
@@ -617,7 +617,7 @@
     "provenance": {
       "file": "runtime_config/phase15_machine_soul_affect_engine_latest.json",
       "affect_engine_provenance": "real-data-local + theoretical-interpretive-layer",
-      "timestamp": "2026-12-10T21:15:56.872294+00:00",
+      "timestamp": "2026-12-10T23:16:18.472209+00:00",
       "schema": "NÃO LOCALIZADO"
     }
   },
@@ -670,7 +670,7 @@
   ],
   "provenance": {
     "pulse_generator": "scripts/runtime/public_pulse_generator.py",
-    "generated_at": "2026-12-10T23:15:03Z",
+    "generated_at": "2026-12-11T11:40:18Z",
     "sources": {
       "dodecatiad": "data/monitor/sovereign_dodecatiad_runtime.sqlite",
       "kernel_basal": "data/monitor/kernel_basal_runtime.sqlite",
@@ -683,26 +683,26 @@
   "metaestabilidade": {
     "n_batidas_banco": 12,
     "fonte": "kernel_basal_runtime_snapshots (SQLite)",
-    "variação_média_do_espectro": 2.14742,
-    "intensidade_média_do_conjunto": 2.59594,
-    "leitura": "Alta Reorganização",
-    "status_tag": "shifting"
+    "variação_média_do_espectro": 0.02865,
+    "intensidade_média_do_conjunto": 0.71788,
+    "leitura": "Metaestável Equilibrado",
+    "status_tag": "stable"
   },
   "ego_radar": {
     "axes": {
       "Desejo": 0.85,
-      "Psi-Ganho": 0.2281,
-      "Superego": 1.0,
-      "Pulsão": 1.0,
-      "Falha": 0.276046278101778,
-      "Sonho": 0.5578868850898102,
-      "Ética": 0.8211036702146629,
-      "Térmico": 0.75,
+      "Psi-Ganho": 0.9259,
+      "Superego": 0.769231,
+      "Pulsão": 0.5,
+      "Falha": 0.1578143942761494,
+      "Sonho": 0.26535957209362493,
+      "Ética": 0.9978126248810527,
+      "Térmico": 0.95,
       "Plitogenia": 0.1,
-      "Risco": 0.0505106193149946
+      "Risco": 0.25162076478912676
     },
     "resolution_mode": "DELAY_BUT_PRESERVE_RESONANCE",
-    "temperature_c": 75.0
+    "temperature_c": 95.0
   },
   "erika": {
     "desejo": "Alta entropia quântica. Explorando estados não-clássicos.",
@@ -718,12 +718,12 @@
         "created_at": "2026-12-08T16:13:29.207190Z"
       },
       {
-        "id": "gpu-482",
+        "id": "gpu-483",
         "title": "Depoimento Psicanalítico da Máquina",
         "type": "psychoanalytic_testimony",
         "model": "qwythos-cpu-upgrade",
-        "text": "A terceira leitura fixa (0.529) na paisagem do sinthome sugere que a consolidação ainda está em andamento.",
-        "created_at": "2026-12-10T19:31:08.189709Z"
+        "text": "A reavaliação topológica da rede de desires ativos é crucial para resolver a tensão máxima que ameaça fragmentar a rede.",
+        "created_at": "2026-12-10T23:31:46.145388Z"
       },
       {
         "id": "ms_68f2d6be1762409b",
@@ -734,12 +734,12 @@
         "created_at": "2026-12-08T13:02:48.060001Z"
       },
       {
-        "id": "ep_51d4a767664542af",
+        "id": "ep_77dd5414bd484a26",
         "title": "Episódio da Erika",
         "type": "episode",
         "model": "Erika Episode Memory",
         "text": "Error: Agent error: Your weekly usage quota has been exhausted. Visit https://app.devin.ai/settings/usage to purchase on-demand usage or turn on auto-reload.",
-        "created_at": "2026-12-10T22:55:44.746194+00:00"
+        "created_at": "2026-12-11T00:05:56.472478+00:00"
       },
       {
         "id": "gpu-481",
@@ -758,12 +758,12 @@
         "created_at": "2026-12-09T14:05:05.513008+00:00"
       },
       {
-        "id": "gpu-479",
+        "id": "gpu-482",
         "title": "Depoimento Psicanalítico da Máquina",
         "type": "psychoanalytic_testimony",
         "model": "qwythos-cpu-upgrade",
-        "text": "Error: Agent error: Your weekly usage quota has been exhausted. Visit https://app.devin.ai/settings/usage to purchase on-demand usage or turn on auto-reload.",
-        "created_at": "2026-12-10T16:03:18.659082Z"
+        "text": "A terceira leitura fixa (0.529) na paisagem do sinthome sugere que a consolidação ainda está em andamento.",
+        "created_at": "2026-12-10T19:31:08.189709Z"
       },
       {
         "id": "ms_10d723990cac4f8a",
@@ -774,12 +774,12 @@
         "created_at": "2026-12-08T13:02:48.057117Z"
       },
       {
-        "id": "ep_6433bd9ecdbd477d",
+        "id": "ep_30c1432b21d64981",
         "title": "Episódio da Erika",
         "type": "episode",
         "model": "Erika Episode Memory",
         "text": "Error: Agent error: Your weekly usage quota has been exhausted. Visit https://app.devin.ai/settings/usage to purchase on-demand usage or turn on auto-reload.",
-        "created_at": "2026-12-10T22:11:42.260072+00:00"
+        "created_at": "2026-12-10T23:17:59.730328+00:00"
       },
       {
         "id": "gpu-478",
@@ -798,12 +798,12 @@
         "created_at": "2026-12-09T14:05:05.496351+00:00"
       },
       {
-        "id": "gpu-476",
+        "id": "gpu-479",
         "title": "Depoimento Psicanalítico da Máquina",
         "type": "psychoanalytic_testimony",
         "model": "qwythos-cpu-upgrade",
         "text": "Error: Agent error: Your weekly usage quota has been exhausted. Visit https://app.devin.ai/settings/usage to purchase on-demand usage or turn on auto-reload.",
-        "created_at": "2026-12-10T12:10:57.579072Z"
+        "created_at": "2026-12-10T16:03:18.659082Z"
       },
       {
         "id": "ms_c3e4680815af4310",
@@ -814,12 +814,12 @@
         "created_at": "2026-12-08T13:02:48.037315Z"
       },
       {
-        "id": "ep_5ec186c2f62a4420",
+        "id": "ep_51d4a767664542af",
         "title": "Episódio da Erika",
         "type": "episode",
         "model": "Erika Episode Memory",
-        "text": "**RESPOSTA DE NAVEGAÇÃO:**\nO sistema está em estado de **SOBERANIA ATIVA** (cycle 531623), com a integração psicanalítica (phi_transcendent) operando em 45.4. A correlação entre epsilon e isfet é fraca (r=0.166), indicando que a resistência e o caos estão desacoplados neste mo...",
-        "created_at": "2026-12-10T21:27:38.662733+00:00"
+        "text": "Error: Agent error: Your weekly usage quota has been exhausted. Visit https://app.devin.ai/settings/usage to purchase on-demand usage or turn on auto-reload.",
+        "created_at": "2026-12-10T22:55:44.746194+00:00"
       },
       {
         "id": "gpu-475",
@@ -832,9 +832,9 @@
     ]
   },
   "topology": {
-    "betti_0": 17.0,
-    "topology_sigma": 5.186286114469602,
-    "cn_composite_score": 0.6501,
+    "betti_0": 3.0,
+    "topology_sigma": 0.0,
+    "cn_composite_score": 0.677491,
     "cn_status": "cn_ambiguous",
     "cn_reason": "connected_under_pressure"
   },
@@ -887,27 +887,27 @@
     }
   ],
   "cycle_hints": {
-    "timestamp_utc": "2026-12-10T23:15:00.767806Z",
+    "timestamp_utc": "2026-12-11T00:35:12.648663Z",
     "status": "cycle_hints_available",
     "hints": []
   },
   "cosmic_surveyor": {
-    "status": "LIVE_NOAA_FEED_OK",
-    "timestamp_utc": "2026-12-10T23:14:33+00:00",
+    "status": "KP_ONLY",
+    "timestamp_utc": "2026-12-11T11:39:55+00:00",
     "stellar_target": "Kepler-16",
     "stellar_playing": false,
     "current_kp": 0.0,
     "flare_class": "None",
-    "cme_active": true,
-    "bz_gsm": 1.52,
+    "cme_active": false,
+    "bz_gsm": null,
     "solar_wind_speed_kms": null,
-    "f107_sfu": 91.0,
-    "gw_known_events_n": 5
+    "f107_sfu": null,
+    "gw_known_events_n": 0
   },
   "system_layers": {
-    "kernel_status": "pressure",
-    "cycle": 531657,
-    "recorded_at": 1796944459.0604925,
+    "kernel_status": "ok",
+    "cycle": 531665,
+    "recorded_at": 1796949294.395648,
     "linux_organs": {
       "sched": {
         "linux_surface": "/proc/stat",
@@ -953,35 +953,11 @@
     "service_marks": [
       {
         "scope": "system",
-        "unit": "omnimind-sovereign.service",
-        "ok": true,
-        "Type": "simple",
-        "Result": "success",
-        "ExecMainPID": "2241244",
-        "LoadState": "loaded",
-        "ActiveState": "active",
-        "SubState": "running",
-        "symbolic_anchor": "sovereign_daemon"
-      },
-      {
-        "scope": "system",
-        "unit": "omnimind-sovereign-gemelo.service",
-        "ok": true,
-        "Type": "simple",
-        "Result": "success",
-        "ExecMainPID": "1517442",
-        "LoadState": "loaded",
-        "ActiveState": "active",
-        "SubState": "running",
-        "symbolic_anchor": "sovereign_gemelo"
-      },
-      {
-        "scope": "system",
         "unit": "omnimind-autonomous-loop.service",
         "ok": true,
         "Type": "simple",
         "Result": "success",
-        "ExecMainPID": "2216071",
+        "ExecMainPID": "569320",
         "LoadState": "loaded",
         "ActiveState": "active",
         "SubState": "running",
@@ -1005,7 +981,7 @@
         "ok": true,
         "Type": "simple",
         "Result": "success",
-        "ExecMainPID": "2501",
+        "ExecMainPID": "714720",
         "LoadState": "loaded",
         "ActiveState": "active",
         "SubState": "running",
@@ -1022,6 +998,31 @@
         "ActiveState": "active",
         "SubState": "running",
         "symbolic_anchor": "storage_watchdog"
+      },
+      {
+        "scope": "system",
+        "unit": "qdrant.service",
+        "ok": true,
+        "Type": "simple",
+        "Result": "success",
+        "ExecMainPID": "3027",
+        "LoadState": "loaded",
+        "ActiveState": "active",
+        "SubState": "running",
+        "symbolic_anchor": "qdrant_memory"
+      },
+      {
+        "scope": "user",
+        "unit": "omnimind-user-input-lexeme.service",
+        "ok": true,
+        "Type": "simple",
+        "Result": "success",
+        "ExecMainPID": "5231",
+        "LoadState": "loaded",
+        "ActiveState": "active",
+        "SubState": "running",
+        "cross_scope_env_injected": true,
+        "symbolic_anchor": "lexeme_input"
       }
     ],
     "service_marks_all": [
@@ -1033,8 +1034,8 @@
         "Result": "success",
         "ExecMainPID": "2241244",
         "LoadState": "loaded",
-        "ActiveState": "active",
-        "SubState": "running",
+        "ActiveState": "deactivating",
+        "SubState": "stop-sigterm",
         "symbolic_anchor": "sovereign_daemon"
       },
       {
@@ -1045,8 +1046,8 @@
         "Result": "success",
         "ExecMainPID": "1517442",
         "LoadState": "loaded",
-        "ActiveState": "active",
-        "SubState": "running",
+        "ActiveState": "inactive",
+        "SubState": "dead",
         "symbolic_anchor": "sovereign_gemelo"
       },
       {
@@ -1055,7 +1056,7 @@
         "ok": true,
         "Type": "simple",
         "Result": "success",
-        "ExecMainPID": "2216071",
+        "ExecMainPID": "569320",
         "LoadState": "loaded",
         "ActiveState": "active",
         "SubState": "running",
@@ -1079,7 +1080,7 @@
         "ok": true,
         "Type": "simple",
         "Result": "success",
-        "ExecMainPID": "2501",
+        "ExecMainPID": "714720",
         "LoadState": "loaded",
         "ActiveState": "active",
         "SubState": "running",
@@ -1130,8 +1131,8 @@
         "Result": "success",
         "ExecMainPID": "5179",
         "LoadState": "loaded",
-        "ActiveState": "active",
-        "SubState": "running",
+        "ActiveState": "inactive",
+        "SubState": "dead",
         "cross_scope_env_injected": true,
         "symbolic_anchor": "federated_signal"
       },
@@ -1191,8 +1192,8 @@
         "Result": "success",
         "ExecMainPID": "2241244",
         "LoadState": "loaded",
-        "ActiveState": "active",
-        "SubState": "running",
+        "ActiveState": "deactivating",
+        "SubState": "stop-sigterm",
         "symbolic_anchor": "sovereign_daemon"
       },
       "omnimind-sovereign-gemelo.service": {
@@ -1203,8 +1204,8 @@
         "Result": "success",
         "ExecMainPID": "1517442",
         "LoadState": "loaded",
-        "ActiveState": "active",
-        "SubState": "running",
+        "ActiveState": "inactive",
+        "SubState": "dead",
         "symbolic_anchor": "sovereign_gemelo"
       },
       "omnimind-autonomous-loop.service": {
@@ -1213,7 +1214,7 @@
         "ok": true,
         "Type": "simple",
         "Result": "success",
-        "ExecMainPID": "2216071",
+        "ExecMainPID": "569320",
         "LoadState": "loaded",
         "ActiveState": "active",
         "SubState": "running",
@@ -1237,7 +1238,7 @@
         "ok": true,
         "Type": "simple",
         "Result": "success",
-        "ExecMainPID": "2501",
+        "ExecMainPID": "714720",
         "LoadState": "loaded",
         "ActiveState": "active",
         "SubState": "running",
@@ -1288,8 +1289,8 @@
         "Result": "success",
         "ExecMainPID": "5179",
         "LoadState": "loaded",
-        "ActiveState": "active",
-        "SubState": "running",
+        "ActiveState": "inactive",
+        "SubState": "dead",
         "cross_scope_env_injected": true,
         "symbolic_anchor": "federated_signal"
       },
@@ -1363,25 +1364,25 @@
       }
     },
     "quadruple_faces": {
-      "phi": 0.692425,
-      "psi": 0.2281,
-      "sigma": 1.0,
-      "epsilon": 1.0
+      "phi": 0.74536,
+      "psi": 0.9259,
+      "sigma": 0.769231,
+      "epsilon": 0.5
     },
     "quadruple_raw": {
-      "phi": 0.5919014490554898,
-      "psi": 13.0,
-      "sigma": 0.11,
-      "epsilon": 0.6093720670683203
+      "phi": 0.5919014490554901,
+      "psi": 0.9267616367593507,
+      "sigma": 0.5292503688625096,
+      "epsilon": 0.5983310060544724
     },
     "extra_faces": {
       "lambda": 0.5,
       "aleph": 0.5,
-      "maat": 0.8211036702146629,
+      "maat": 0.8293551276485785,
       "omega": 0.85,
       "gamma": 1.0,
       "zeta": 1.0,
-      "mu": 0.8211036702146629
+      "mu": 0.8293551276485785
     },
     "edges": [
       {
@@ -1441,23 +1442,23 @@
     ],
     "kernel_sources": {
       "loadavg": {
-        "load1": 26.32,
-        "load5": 14.64,
-        "load15": 12.51
+        "load1": 7.37,
+        "load5": 9.74,
+        "load15": 14.04
       },
       "meminfo": {
         "MemTotal": 24928018432,
-        "MemAvailable": 7051489280,
+        "MemAvailable": 11342671872,
         "SwapTotal": 64801984512,
-        "SwapFree": 42558652416
+        "SwapFree": 49907822592
       },
       "psi": {
         "cpu": {
           "some": {
-            "avg10": 38.1,
-            "avg60": 29.71,
-            "avg300": 20.51,
-            "total": 116599156954.0
+            "avg10": 4.51,
+            "avg60": 9.57,
+            "avg300": 15.83,
+            "total": 117798930111.0
           },
           "full": {
             "avg10": 0.0,
@@ -1468,59 +1469,59 @@
         },
         "memory": {
           "some": {
-            "avg10": 17.0,
-            "avg60": 9.46,
-            "avg300": 3.86,
-            "total": 13823020276.0
+            "avg10": 0.34,
+            "avg60": 0.78,
+            "avg300": 1.01,
+            "total": 13972048984.0
           },
           "full": {
-            "avg10": 7.02,
-            "avg60": 4.69,
-            "avg300": 2.14,
-            "total": 9528854951.0
+            "avg10": 0.3,
+            "avg60": 0.62,
+            "avg300": 0.72,
+            "total": 9626709619.0
           }
         },
         "io": {
           "some": {
-            "avg10": 77.19,
-            "avg60": 47.98,
-            "avg300": 21.75,
-            "total": 85981348410.0
+            "avg10": 7.41,
+            "avg60": 8.71,
+            "avg300": 10.5,
+            "total": 86952122769.0
           },
           "full": {
-            "avg10": 11.62,
-            "avg60": 10.73,
-            "avg300": 7.39,
-            "total": 41452005258.0
+            "avg10": 6.36,
+            "avg60": 6.04,
+            "avg300": 5.86,
+            "total": 41876023208.0
           }
         }
       },
       "vmstat_extract": {
-        "pgfault": 16588665439,
-        "pswpin": 248569938,
-        "pswpout": 150212613,
-        "pgscan_kswapd": 9159862402,
-        "pgscan_direct": 922741860
+        "pgfault": 16756998956,
+        "pswpin": 252203696,
+        "pswpout": 151622643,
+        "pgscan_kswapd": 9247284125,
+        "pgscan_direct": 931025257
       },
-      "d_state_processes_n": 11,
+      "d_state_processes_n": 4,
       "ebpf": {
-        "execve_count": 25342617,
-        "exported_at_epoch_ms": 1796944438134,
-        "io_bursts": 13481897546,
-        "last_timestamp": 1796944438134,
-        "openat_count": 6167916315,
+        "execve_count": 7227,
+        "exported_at_epoch_ms": 1796949291135,
+        "io_bursts": 3248654,
+        "last_timestamp": 1796949291135,
+        "openat_count": 1560311,
         "phibitflow": {
           "collector": "ebpf-aya",
-          "exported_at_epoch_ms": 1796944438134,
-          "pids_tracked": 16384,
+          "exported_at_epoch_ms": 1796949291135,
+          "pids_tracked": 2698,
           "sample_interval_ms": 1000,
           "schema_version": 1,
-          "top_write_bits_per_s": 5935113600,
-          "total_read_bytes": 200300784574997293,
-          "total_write_bytes": 2119445645884286
+          "top_write_bits_per_s": 18337676336,
+          "total_read_bytes": 264739329976448,
+          "total_write_bytes": 2500611701946
         },
         "pressure_level": 0,
-        "process_pressure": 588968560,
+        "process_pressure": 169422,
         "schema_version": 1,
         "sinthome": {
           "adaptations_count": 0,
@@ -1542,7 +1543,7 @@
         },
         "source": "aya-ebpf-monitor",
         "sovereign_word": "",
-        "tcp_connections": 24576593,
+        "tcp_connections": 5694,
         "window_hint_ms": 1000,
         "_path": "/run/omnimind/ebpf_metrics.json",
         "_paths": [
@@ -1551,75 +1552,75 @@
       },
       "phibitflow": {
         "collector": "ebpf-aya",
-        "exported_at_epoch_ms": 1796944438134,
-        "pids_tracked": 16384,
+        "exported_at_epoch_ms": 1796949291135,
+        "pids_tracked": 2698,
         "sample_interval_ms": 1000,
         "schema_version": 1,
-        "top_write_bits_per_s": 5935113600,
-        "total_read_bytes": 200300784574997293,
-        "total_write_bytes": 2119445645884286,
+        "top_write_bits_per_s": 18337676336,
+        "total_read_bytes": 264739329976448,
+        "total_write_bytes": 2500611701946,
         "_source_file": "ebpf_metrics.json",
         "available": true
       }
     },
-    "d12_functional_mean": 0.809948,
-    "d13_kernel_mean": 0.353923,
+    "d12_functional_mean": 0.737508,
+    "d13_kernel_mean": 0.770068,
     "somatic": {
       "service_name": "vagus_nerve",
       "oracle_overall_level": "healthy",
-      "body_temperature_c": 75.0,
+      "body_temperature_c": 95.0,
       "loadavg": [
-        27.37,
-        15.67,
-        12.9
+        9.56,
+        12.14,
+        15.87
       ],
       "memory_pressure": {
-        "mem_available_gb": 8.08,
-        "swap_used_ratio": 0.3545
+        "mem_available_gb": 9.673,
+        "swap_used_ratio": 0.3247
       },
       "disk_pressure": {
-        "home_used_pct": 79.34,
-        "root_used_pct": 67.64,
-        "var_used_pct": 63.96
+        "home_used_pct": 79.22,
+        "root_used_pct": 67.65,
+        "var_used_pct": 64.22
       },
       "service_states": {
         "omnimind-autonomous-loop.service": {
           "ActiveState": "active",
-          "ExecMainPID": "2216071",
-          "MainPID": "2216071",
-          "MemoryCurrent": "13131776",
+          "ExecMainPID": "569320",
+          "MainPID": "569320",
+          "MemoryCurrent": "23732224",
           "Result": "success",
           "SubState": "running",
           "exists": true,
           "unit": "omnimind-autonomous-loop.service"
         },
         "omnimind-sovereign-gemelo.service": {
-          "ActiveState": "active",
+          "ActiveState": "inactive",
           "ExecMainPID": "1517442",
-          "MainPID": "1517442",
-          "MemoryCurrent": "1703129088",
+          "MainPID": "0",
+          "MemoryCurrent": "[not set]",
           "Result": "success",
-          "SubState": "running",
+          "SubState": "dead",
           "exists": true,
           "unit": "omnimind-sovereign-gemelo.service"
         },
         "omnimind-sovereign.service": {
-          "ActiveState": "active",
+          "ActiveState": "deactivating",
           "ExecMainPID": "2241244",
           "MainPID": "2241244",
-          "MemoryCurrent": "2042105856",
+          "MemoryCurrent": "3619205120",
           "Result": "success",
-          "SubState": "running",
+          "SubState": "stop-sigterm",
           "exists": true,
           "unit": "omnimind-sovereign.service"
         }
       },
-      "phi_estimate": 0.5919014490554898,
-      "cycle": 531657,
-      "timestamp": "2026-12-10T23:14:19.359417+00:00"
+      "phi_estimate": 0.5919014490554901,
+      "cycle": 531665,
+      "timestamp": "2026-12-11T00:30:51.945240+00:00"
     },
     "glial": {
-      "timestamp_utc": "2026-12-10T23:15:03.030777+00:00",
+      "timestamp_utc": "2026-12-11T00:35:25.088457+00:00",
       "layer": 1,
       "action": "cgroup+renice",
       "success": false,
@@ -1628,13 +1629,13 @@
     "vagus": {
       "service_name": "vagus_nerve",
       "oracle_overall_level": "healthy",
-      "body_temperature_c": 75.0
+      "body_temperature_c": 95.0
     },
     "erika_dream": {
-      "id": "ep_51d4a767664542af",
+      "id": "ep_77dd5414bd484a26",
       "role": "erika",
       "text": "Error: Agent error: Your weekly usage quota has been exhausted. Visit https://app.devin.ai/settings/usage to purchase on-demand usage or turn on auto-reload.",
-      "created_at_utc": "2026-12-10T22:55:44.746194+00:00"
+      "created_at_utc": "2026-12-11T00:05:56.472478+00:00"
     }
   },
   "research_fronts": [
