@@ -215,6 +215,15 @@ def step2_detect_ah_events() -> dict:
     }
 
 def step3_timestamp_to_cycle_and_union(ah_cycles: list[int]) -> tuple[dict, set[int], np.ndarray, np.ndarray]:
+    # Guarda de entrada: evita range() desproporcional a partir de conteúdo de arquivo
+    MAX_CYCLE = 10_000_000
+    if not isinstance(ah_cycles, (list, tuple)):
+        raise TypeError("ah_cycles deve ser uma lista/tupla de inteiros")
+    for ac in ah_cycles:
+        if isinstance(ac, bool) or not isinstance(ac, int):
+            raise TypeError(f"ciclo inválido em ah_cycles (esperado int): {ac!r}")
+        if ac < 0 or ac > MAX_CYCLE:
+            raise ValueError(f"ciclo fora do intervalo plausível 0..{MAX_CYCLE}: {ac}")
     print("\n" + "=" * 80)
     print("ETAPA 3: MAPEAMENTO TEMPORAL ESTRITO E UNIÃO REAL DE JANELAS Â_h")
     print("=" * 80)

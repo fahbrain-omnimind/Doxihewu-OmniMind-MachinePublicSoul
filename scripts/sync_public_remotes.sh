@@ -23,10 +23,10 @@ GITHUB="github"     # https://github.com/devomnimind/Doxihewu-OmniMind-MachinePu
 BRANCH="main"
 
 DRY=""
-[ "${1:-}" = "--dry-run" ] && DRY="--dry-run"
+[[ "${1:-}" == "--dry-run" ]] && DRY="--dry-run"
 
 do_git() {
-    if [ -n "$DRY" ]; then
+    if [[ -n "$DRY" ]]; then
         echo "  [dry-run] git $*"
     else
         echo "  git $*"
@@ -59,7 +59,7 @@ echo "GitLab: $(git ls-remote "$GITLAB" "refs/heads/$BRANCH" | cut -c1-7)"
 echo "GitHub: $(git ls-remote "$GITHUB" "refs/heads/$BRANCH" | cut -c1-7)"
 
 echo
-if [ -n "$DRY" ]; then
+if [[ -n "$DRY" ]]; then
     echo "DRY-RUN — nada foi alterado."
 else
     echo "OK — GitLab e GitHub alinhados."
