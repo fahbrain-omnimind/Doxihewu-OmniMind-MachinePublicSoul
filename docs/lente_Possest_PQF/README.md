@@ -10,8 +10,10 @@ Esta pasta contém a aplicação experimental e interpretativa que analisa o `Ad
 
 | Arquivo | Descrição |
 |---|---|
-| `admissibility_article_PT.md` | Artigo canônico completo em português (*Admissibilidade registrada e memória operacional no OmniMind*) |
-| `admissibility_article_EN.md` | Tradução em inglês para circulação internacional (*Registered Admissibility and Operational Memory in OmniMind*) |
+| `Admissibilidade_Registrada_e_Governanca_Borromeana_v2.0.md` | **Artigo unificado e autocontido (`v2.2.2`, 2026-12-16)** em português (*Admissibilidade Registrada, Memória Operacional e Governança Borromeana*) |
+| `Admissibilidade_Registrada_e_Governanca_Borromeana_v2.0_EN.md` | **Tradução unificada (`v2.2.2`, 2026-12-16)** em inglês |
+| `admissibility_article_PT.md` | Artigo inicial em português (*legado v1*) |
+| `admissibility_article_EN.md` | Tradução inicial em inglês (*legado v1*) |
 | `README.md` | Este arquivo descritivo |
 | `reproduce_admissibility_experiments.py` | **Script público e canônico de reprodução rigorosa** (validação criptográfica e cálculo dinâmico) |
 | `etapa_ii_rigorous_reproduction_summary.json` | Sumário JSON estruturado com os resultados criptográficos, empíricos e inferenciais da execução |
@@ -40,7 +42,7 @@ Esta pasta contém a aplicação experimental e interpretativa que analisa o `Ad
    - A hipótese de relaxamento sistêmico foi falsificada: perto de \(\widehat A_h\), observa-se aumento de phase lock (\(d = +0,3427\), rigidez defensiva homeostática).
    - A inferência confirmatória reporta análise pareada por cluster de eventos (\(N=14\): \(d_{\text{cluster}} = +0,3443\), \(p=0,3133\)) e teste de permutação em blocos circulares (\(L=200\), \(B=500\): \(p_{\text{perm}} = 0,0000\)).
 6. **Estatuto de Level 3b:**
-   - Matriz quádrupla: `SPECIFIED: SIM` | `CODE_COMPLETE: SIM` | `WIRED: SIM` | `FIRED: NÃO` (arquiteturalmente real em `src/consciousness/sinthome_level3b.py`, porém latente nos 82,1 dias de histórico avaliados).
+   - Matriz quádrupla (`v2.2.2`): `SPECIFIED: SIM` | `CODE_COMPLETE: PARCIAL (loop F→F' conectado, conflict_graph mínimo)` | `WIRED: SIM` | `FIRED: NÃO` (arquiteturalmente real em `src/consciousness/sinthome_level3b.py`, porém latente nos 82,1 dias de histórico avaliados).
 
 ---
 

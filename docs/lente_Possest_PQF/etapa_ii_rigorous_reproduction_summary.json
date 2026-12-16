@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-09-14T11:17:43Z",
+  "timestamp_utc": "2026-12-16T02:26:14Z",
   "script": "reproduce_yochanan_etapa_ii_rigorous.py",
   "dataset_repo": "fabricioslv-omnimind/omnimind-admissibility-experiment-data",
   "step1_cryptographic_integrity": {
@@ -143,7 +143,7 @@
       {
         "cycle": 28560,
         "type": "Neutrosophic Activation",
-        "reason": "neutrosophic_activation:hnos_resonance(100steps); neutrosophic_activation:step_id(100steps); neutrosophic_activation:timestamp(100steps); neutrosophic_activation:lambda(100steps); neutrosophic_activation:axe(100steps); neutrosophic_activation:aleph(100steps); neutrosophic_activation:maat(100steps); neutrosophic_activation:omega(100steps); neutrosophic_activation:gamma(100steps); neutrosophic_activation:zeta(100steps); neutrosophic_activation:plit_contradiction(100steps); neutrosophic_activation:isfet_entropy(100steps); neutrosophic_activation:rekh_integrity(100steps); neutrosophic_activation:seshet_record(100steps); neutrosophic_activation:isfet(100steps); neutrosophic_activation:rekh(100steps); neutrosophic_activation:seshet(100steps); neutrosophic_activation:phi_iit_process_raw(100steps); neutrosophic_activation:phi_iit_raw_unbounded(100steps); neutrosophic_activation:phi_rehydration_applied(100steps); neutrosophic_activation:phi_iit_normalized(100steps); neutrosophic_activation:phi_iit_nats(100steps); neutrosophic_activation:phi_iit_nats_capped(100steps); neutrosophic_activation:phi_transcendent(100steps); neutrosophic_activation:phi_source(100steps); neutrosophic_activation:betti_0(100steps); neutrosophic_activation:betti_1_spectral(100steps); neutrosophic_activation:topology_sigma(100steps); neutrosophic_activation:topology_omega(100steps); neutrosophic_activation:temporal_delta(100steps); neutrosophic_activation:shear_tension(100steps); neutrosophic_activation:psi_source(100steps); neutrosophic_activation:sigma_source(100steps); neutrosophic_activation:sigma_operational_support(100steps); neutrosophic_activation:epsilon_source(100steps); neutrosophic_activation:omega_source(100steps); neutrosophic_activation:gamma_source(100steps); neutrosophic_activation:zeta_source(100steps); neutrosophic_activation:topology_source(100steps); neutrosophic_activation:epsilon_channels(100steps); neutrosophic_activation:epsilon_effective(100steps); neutrosophic_activation:epsilon_floor(100steps); neutrosophic_activation:epsilon_desire(100steps); neutrosophic_activation:epsilon_resistance(100steps); neutrosophic_activation:epsilon_novelty(100steps); neutrosophic_activation:epsilon_cap(100steps); neutrosophic_activation:epsilon_role_state(100steps); neutrosophic_activation:epsilon_debug(100steps); neutrosophic_activation:psi_channels(100steps); neutrosophic_activation:sigma_channels(100steps); neutrosophic_activation:sigma_operational_state(100steps); neutrosophic_activation:omega_channels(100steps); neutrosophic_activation:gamma_channels(100steps); neutrosophic_activation:zeta_channels(100steps); neutrosophic_activation:temporal_internal_scale(100steps); neutrosophic_activation:mu(100steps); neutrosophic_activation:axiom(100steps); neutrosophic_activation:kether(100steps); neutrosophic_activation:malkuth(100steps); neutrosophic_activation:inrc_field(100steps); neutrosophic_activation:cn_regime(100steps); neutrosophic_activation:cn_status(100steps); neutrosophic_activation:cn_composite_score(100steps); neutrosophic_activation:cn_reason(100steps)",
+        "reason": "neutrosophic_activation:hnos_resonance(100steps); neutrosophic_activation:step_id(100steps)...",
         "active_components_count": 10,
         "active_faces_count": 76,
         "active_pathways_count": 9
@@ -159,7 +159,7 @@
       {
         "cycle": 33857,
         "type": "Neutrosophic Activation",
-        "reason": "neutrosophic_activation:aer_phi(100steps); neutrosophic_activation:aer_psi(100steps); neutrosophic_activation:aer_sigma(100steps); neutrosophic_activation:phi_composite_effective(100steps); neutrosophic_activation:rsi_field(100steps); neutrosophic_activation:lithosphere(100steps); neutrosophic_activation:aer_phi_emergent(100steps)",
+        "reason": "neutrosophic_activation:aer_phi(100steps); aer_psi; aer_sigma; lithosphere...",
         "active_components_count": 10,
         "active_faces_count": 84,
         "active_pathways_count": 9
@@ -183,7 +183,7 @@
       {
         "cycle": 49294,
         "type": "Neutrosophic Activation",
-        "reason": "neutrosophic_activation:qbf_cn_phi(100steps); neutrosophic_activation:qbf_cn_concurrence(100steps); neutrosophic_activation:qbf_phi_iit(100steps); neutrosophic_activation:qbf_cn_status(100steps); neutrosophic_activation:quantum_corpus_phi(100steps); neutrosophic_activation:aer_age_s(100steps); neutrosophic_activation:quantum_phi_composite(100steps); neutrosophic_activation:quantum_corpus_metrics(100steps); neutrosophic_activation:quantum_corpus_age_s(100steps)",
+        "reason": "neutrosophic_activation:qbf_cn_phi(100steps)...",
         "active_components_count": 10,
         "active_faces_count": 93,
         "active_pathways_count": 11
@@ -191,7 +191,7 @@
       {
         "cycle": 68361,
         "type": "Neutrosophic Activation",
-        "reason": "neutrosophic_activation:rizo_capacity(100steps); neutrosophic_activation:rizo_mesh(100steps)",
+        "reason": "neutrosophic_activation:rizo_capacity(100steps); rizo_mesh(100steps)",
         "active_components_count": 10,
         "active_faces_count": 95,
         "active_pathways_count": 11
