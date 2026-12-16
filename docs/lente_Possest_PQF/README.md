@@ -10,8 +10,8 @@ Esta pasta contém a aplicação experimental e interpretativa que analisa o `Ad
 
 | Arquivo | Descrição |
 |---|---|
-| `Admissibilidade_Registrada_e_Governanca_Borromeana_v2.0.md` | **Artigo unificado e autocontido (`v2.2.2`, 2026-12-16)** em português (*Admissibilidade Registrada, Memória Operacional e Governança Borromeana*) |
-| `Admissibilidade_Registrada_e_Governanca_Borromeana_v2.0_EN.md` | **Tradução unificada (`v2.2.2`, 2026-12-16)** em inglês |
+| `Admissibilidade_Registrada_e_Governanca_Borromeana_v2.0.md` | **Artigo unificado e autocontido (`v2.2.3`, 2026-12-16)** em português (*Admissibilidade Registrada, Memória Operacional e Governança Borromeana*) |
+| `Admissibilidade_Registrada_e_Governanca_Borromeana_v2.0_EN.md` | **Tradução unificada (`v2.2.3`, 2026-12-16)** em inglês |
 | `admissibility_article_PT.md` | Artigo inicial em português (*legado v1*) |
 | `admissibility_article_EN.md` | Tradução inicial em inglês (*legado v1*) |
 | `README.md` | Este arquivo descritivo |
